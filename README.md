@@ -9,10 +9,16 @@ Analyzed stock market price data for five companies (AAPL, AMZN, JPM, MSFT, XOM)
 ## 📁 Project Structure
 
 ```text
-STOCK_MARKET_ANALYSIS_USING_SQL_SERVER/
+RETAIL_SALES_ANALYSIS_USING_PYTHON/
 │
-├── stock_market_analysis.ipynb
-└── README.md
+├── dataset/
+│   └── sales_dataset.csv
+│
+├── notebooks/
+│   └── sales_data_analysis.ipynb
+│
+├── README.md
+└── .gitignore
 ```
 
 ## 🛠️ Technologies Used
